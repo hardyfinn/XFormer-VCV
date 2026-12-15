@@ -9,15 +9,17 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/xformer-vcv",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "Multi",
       "name": "X|FORMER Multi",
-      "description": "All seven X|FORMER engines behind one panel: pick the engine on the display's ENGINE page",
-      "tags": ["Sequencer", "Random"]
+      "description": "[Sequencer] All seven X|FORMER engines behind one panel: pick the engine on the display's ENGINE page",
+      "tags": [
+        "Sequencer",
+        "Random"
+      ]
     }
   ]
 }
